@@ -1,0 +1,11 @@
+{
+  "name": "@werewolf-ai/ai-engine",
+  "version": "0.1.0",
+  "description": "AI 决策引擎 — 人格系统、策略推理、发言生成",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "test": "vitest run"
+  },
+  "license": "MIT"
+}

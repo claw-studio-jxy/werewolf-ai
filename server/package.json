@@ -1,0 +1,13 @@
+{
+  "name": "@werewolf-ai/server",
+  "version": "0.1.0",
+  "description": "狼人杀游戏服务端 — WebSocket 实时通信与房间管理",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsx watch src/index.ts",
+    "start": "node dist/index.js",
+    "test": "vitest run"
+  },
+  "license": "MIT"
+}

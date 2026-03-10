@@ -1,0 +1,13 @@
+{
+  "name": "@werewolf-ai/game-logic",
+  "version": "0.1.0",
+  "description": "狼人杀核心规则引擎 — 独立可测试的游戏状态机",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "test": "vitest run",
+    "test:watch": "vitest"
+  },
+  "license": "MIT"
+}
