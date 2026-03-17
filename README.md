@@ -35,8 +35,26 @@ werewolf-ai/
 ├── server/            游戏服务端 (Node.js/TypeScript)
 ├── game-logic/        独立游戏规则引擎
 ├── ai-engine/         AI 决策引擎
+├── h5-prototype/      H5 原型 Demo（React + Vite + TypeScript）
 ├── shared/proto/      共享类型和协议定义
 └── scripts/           构建和部署脚本
+```
+
+## H5 原型 Demo
+
+仓库中新增了 `h5-prototype/`，用于承载基于 `H5_PROTOTYPE_TECHNICAL_DESIGN.md` 落地的本地可玩 Demo：
+
+- 10 人标准板子完整闭环：昼夜、发言、投票、夜间技能、猎人反击、复盘
+- 前端内置 authority engine，用于本地联调和玩法验证
+- 预留 `.env.example`、WebSocket、RTC、TTS、断线恢复的接入位
+
+单独运行方式：
+
+```bash
+cd h5-prototype
+cp .env.example .env.local
+npm install
+npm run dev
 ```
 
 ## 开发路线

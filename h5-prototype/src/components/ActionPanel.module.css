@@ -1,0 +1,133 @@
+.panel {
+  border: 1px solid var(--line);
+  border-radius: 22px;
+  padding: 18px;
+  background: rgba(255, 255, 255, 0.04);
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  align-items: flex-start;
+  margin-bottom: 14px;
+}
+
+.header h3 {
+  margin: 0 0 6px;
+}
+
+.header p {
+  margin: 0;
+  color: var(--text-1);
+  font-size: 14px;
+}
+
+.role {
+  padding: 8px 12px;
+  border-radius: 999px;
+  background: rgba(223, 184, 123, 0.14);
+  color: var(--gold);
+  white-space: nowrap;
+}
+
+.block {
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+  padding-top: 14px;
+  margin-top: 14px;
+}
+
+.label,
+.subTitle {
+  display: block;
+  color: var(--text-2);
+  font-size: 12px;
+  margin-bottom: 8px;
+  text-transform: uppercase;
+  letter-spacing: 0.18em;
+}
+
+.log {
+  margin: 0;
+  padding-left: 18px;
+  color: var(--text-1);
+}
+
+textarea {
+  width: 100%;
+  resize: vertical;
+  min-height: 140px;
+  border-radius: 18px;
+  border: 1px solid var(--line);
+  background: rgba(8, 12, 20, 0.9);
+  color: var(--text-0);
+  padding: 14px;
+}
+
+.inlineActions,
+.resourceRow {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-top: 12px;
+}
+
+.resourceRow {
+  color: var(--text-1);
+}
+
+.targetGrid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 10px;
+  margin-bottom: 14px;
+}
+
+.targetGrid button,
+.panel button {
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  background: rgba(255, 255, 255, 0.04);
+  color: var(--text-0);
+  padding: 12px 14px;
+}
+
+.targetActive {
+  border-color: rgba(223, 184, 123, 0.32) !important;
+  background: rgba(223, 184, 123, 0.12) !important;
+  color: var(--gold) !important;
+}
+
+.secondary {
+  background: transparent !important;
+  color: var(--text-1) !important;
+}
+
+.checkbox {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  margin-bottom: 14px;
+}
+
+.tip {
+  padding: 12px 14px;
+  border-radius: 16px;
+  background: rgba(120, 167, 223, 0.08);
+  color: var(--sky);
+}
+
+.waitingCopy {
+  margin: 12px 0 0;
+  color: var(--text-1);
+}
+
+@media (max-width: 720px) {
+  .targetGrid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .header {
+    flex-direction: column;
+  }
+}

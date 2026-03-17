@@ -1,0 +1,102 @@
+.grid {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.card {
+  position: relative;
+  min-height: 132px;
+  padding: 14px;
+  border-radius: 22px;
+  background:
+    linear-gradient(160deg, hsla(var(--seat-accent), 45%, 52%, 0.16), rgba(255, 255, 255, 0.02)),
+    rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  transition: transform 180ms ease, border-color 180ms ease, box-shadow 180ms ease;
+}
+
+.card:hover {
+  transform: translateY(-2px);
+  border-color: rgba(223, 184, 123, 0.24);
+}
+
+.cardTop {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  color: var(--text-2);
+  font-size: 12px;
+}
+
+.seatId {
+  color: var(--gold);
+}
+
+.card h4 {
+  margin: 10px 0 6px;
+  font-size: 20px;
+}
+
+.meta {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  color: var(--text-1);
+  font-size: 13px;
+}
+
+.claim,
+.role,
+.tag {
+  margin-top: 10px;
+  display: inline-flex;
+  width: fit-content;
+  padding: 6px 10px;
+  border-radius: 999px;
+  font-size: 12px;
+}
+
+.claim {
+  background: rgba(120, 167, 223, 0.15);
+  color: var(--sky);
+}
+
+.role {
+  background: rgba(223, 184, 123, 0.18);
+  color: var(--gold);
+}
+
+.tag {
+  background: rgba(114, 182, 139, 0.15);
+  color: var(--emerald);
+}
+
+.human {
+  border-color: rgba(223, 184, 123, 0.32);
+}
+
+.current {
+  box-shadow: 0 0 0 1px rgba(223, 184, 123, 0.35), 0 0 30px rgba(223, 184, 123, 0.18);
+}
+
+.pending {
+  box-shadow: 0 0 0 1px rgba(202, 92, 86, 0.35), 0 0 30px rgba(202, 92, 86, 0.18);
+}
+
+.dead {
+  opacity: 0.58;
+  filter: grayscale(0.18);
+}
+
+@media (max-width: 1120px) {
+  .grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 680px) {
+  .grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}

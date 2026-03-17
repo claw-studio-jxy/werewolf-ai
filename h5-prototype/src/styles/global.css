@@ -1,0 +1,69 @@
+:root {
+  color-scheme: dark;
+  font-family: "Avenir Next", "Segoe UI Variable", "PingFang SC", "Hiragino Sans GB",
+    sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+  --bg-0: #090b12;
+  --bg-1: #121726;
+  --bg-2: #1b2233;
+  --bg-3: rgba(255, 255, 255, 0.08);
+  --panel: rgba(11, 17, 29, 0.8);
+  --panel-strong: rgba(17, 23, 39, 0.94);
+  --text-0: #f4f1e6;
+  --text-1: #d5d0c0;
+  --text-2: #8f97aa;
+  --line: rgba(255, 255, 255, 0.1);
+  --gold: #dfb87b;
+  --gold-soft: rgba(223, 184, 123, 0.18);
+  --crimson: #ca5c56;
+  --emerald: #72b68b;
+  --sky: #78a7df;
+  --shadow: 0 24px 80px rgba(0, 0, 0, 0.35);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  min-height: 100%;
+  margin: 0;
+}
+
+body {
+  background:
+    radial-gradient(circle at top, rgba(223, 184, 123, 0.18), transparent 34%),
+    radial-gradient(circle at 20% 20%, rgba(114, 182, 139, 0.12), transparent 28%),
+    linear-gradient(180deg, #090b12 0%, #0e1420 45%, #111827 100%);
+  color: var(--text-0);
+}
+
+body::before {
+  content: '';
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  background-image:
+    linear-gradient(rgba(255, 255, 255, 0.025) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.025) 1px, transparent 1px);
+  background-size: 48px 48px;
+  mask-image: radial-gradient(circle at center, black 42%, transparent 88%);
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+a {
+  color: inherit;
+}

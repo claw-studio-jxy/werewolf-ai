@@ -1,0 +1,19 @@
+.stack,
+.asideStack {
+  display: grid;
+  gap: 18px;
+}
+
+.tools {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.tools button {
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  background: rgba(255, 255, 255, 0.04);
+  color: var(--text-0);
+  padding: 10px 14px;
+}

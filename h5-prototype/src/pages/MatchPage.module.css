@@ -1,0 +1,62 @@
+.panel,
+.aside {
+  display: grid;
+  place-items: center;
+  text-align: center;
+  min-height: 360px;
+}
+
+.spinner {
+  width: 96px;
+  height: 96px;
+  border-radius: 50%;
+  border: 1px solid rgba(223, 184, 123, 0.26);
+  border-top-color: var(--gold);
+  animation: spin 1s linear infinite;
+  margin-bottom: 18px;
+}
+
+.panel strong {
+  font-size: 28px;
+}
+
+.panel p,
+.aside p {
+  color: var(--text-1);
+}
+
+.progress {
+  display: grid;
+  grid-template-columns: repeat(10, 1fr);
+  gap: 10px;
+  width: min(420px, 100%);
+  margin-top: 18px;
+}
+
+.dot {
+  display: block;
+  height: 10px;
+  border-radius: 999px;
+  background: rgba(223, 184, 123, 0.18);
+  animation: pulse 1.2s ease infinite;
+}
+
+.dot:nth-child(odd) {
+  animation-delay: 0.15s;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes pulse {
+  0%,
+  100% {
+    opacity: 0.35;
+  }
+  50% {
+    opacity: 1;
+  }
+}

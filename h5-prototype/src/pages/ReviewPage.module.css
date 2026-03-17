@@ -1,0 +1,93 @@
+.stack,
+.aside {
+  display: grid;
+  gap: 18px;
+}
+
+.summary,
+.advice,
+.aside {
+  border: 1px solid var(--line);
+  border-radius: 22px;
+  padding: 20px;
+  background: rgba(255, 255, 255, 0.04);
+}
+
+.summary h3,
+.advice h3,
+.aside h3 {
+  margin: 0 0 14px;
+}
+
+.points {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.point {
+  border-radius: 18px;
+  padding: 16px;
+  background: rgba(255, 255, 255, 0.04);
+}
+
+.point strong {
+  display: block;
+  margin-bottom: 8px;
+}
+
+.point p,
+.advice p,
+.point span {
+  margin: 0;
+  color: var(--text-1);
+}
+
+.point span {
+  display: block;
+  margin-top: 10px;
+}
+
+.roleList {
+  display: grid;
+  gap: 10px;
+}
+
+.roleRow {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 12px 0;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.roleRow:last-child {
+  border-bottom: 0;
+  padding-bottom: 0;
+}
+
+.actions {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.actions button {
+  border: 0;
+  border-radius: 18px;
+  padding: 14px 18px;
+  background: linear-gradient(135deg, #ddb478, #a85f34);
+  color: #120b05;
+  font-weight: 800;
+}
+
+.secondary {
+  background: rgba(255, 255, 255, 0.08) !important;
+  color: var(--text-0) !important;
+}
+
+@media (max-width: 960px) {
+  .points {
+    grid-template-columns: 1fr;
+  }
+}
